@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "CorpEvents_2026!",
+      "fullName": "Администратор Системы",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "ivan",
+      "password": "UserEvents_2026!",
+      "fullName": "Иван Петров",
+      "role": "user"
+    },
+    {
+      "username": "robotnik",
+      "password": "1234",
+      "fullName": "Алексей Смирнов",
+      "role": "user",
+      "id": "pzPwzWC"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "Новогодний корпоратив",
+      "description": "Праздничный ужин, конкурсы, живая музыка и подведение итогов года.",
+      "eventDate": "2027-01-15T18:00",
+      "location": "Конференц-зал «Аврора»",
+      "imageUrl": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80",
+      "maxGuests": 50,
+      "properties": [
+        {
+          "key": "Дресс-код",
+          "value": "Smart Casual"
+        },
+        {
+          "key": "Можно с детьми",
+          "value": "Нет"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Воркшоп по TypeScript и React",
+      "description": "Практический разбор современных паттернов разработки SPA-приложений.",
+      "eventDate": "2027-02-10T14:00",
+      "location": "Переговорная №3",
+      "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80",
+      "maxGuests": 15,
+      "properties": [
+        {
+          "key": "Уровень",
+          "value": "Middle / Junior+"
+        },
+        {
+          "key": "Ноутбук",
+          "value": "Обязателен"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Зимний тимбилдинг на природе",
+      "description": "Активный отдых, квест на свежем воздухе и горячий обед.",
+      "eventDate": "2027-02-22T10:00",
+      "location": "База отдыха «Сосновый бор»",
+      "imageUrl": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=900&q=80",
+      "maxGuests": null,
+      "properties": [
+        {
+          "key": "Трансфер",
+          "value": "Автобус от офиса в 09:00"
+        },
+        {
+          "key": "Можно с детьми",
+          "value": "Да"
+        }
+      ]
+    }
+  ],
+  "registrations": [
+    {
+      "id": "1",
+      "eventId": "1",
+      "userId": "2",
+      "comment": "Буду обязательно!",
+      "createdAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "eventId": "1",
+      "userId": "pzPwzWC",
+      "comment": "",
+      "createdAt": "2026-12-24T07:51:59.099Z",
+      "id": "R_pKD8n"
+    },
+    {
+      "eventId": "2",
+      "userId": "pzPwzWC",
+      "comment": "",
+      "createdAt": "2026-12-24T07:52:04.962Z",
+      "id": "0VTPKwp"
+    }
+  ]
+}
